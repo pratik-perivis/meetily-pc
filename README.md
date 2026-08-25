@@ -245,7 +245,7 @@ For organizations needing 100+ users or managed compliance solutions, explore [M
 We welcome contributions from the community! If you have any questions or suggestions, please open an issue or submit a pull request. Please follow the established project structure and guidelines. For more details, refer to the [CONTRIBUTING.md](CONTRIBUTING.md) file.
 
 Thanks for all the contributions. Our community is what makes this project possible.
-
+ - sneaky little commit here
 ## License
 
 MIT License - Feel free to use this project for your own purposes.
